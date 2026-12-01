@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stars RP — RP-сервер в GTA 5</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="logo">STARS<span>RP</span></div>
+  <nav>
+    <a href="#servers">Серверы</a>
+    <a href="#rules">Правила</a>
+    <a href="#howto">Как начать</a>
+    <a href="#" class="btn-discord">Discord</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>ТВОЙ ПУТЬ.<br>ТВОЯ ИСТОРИЯ.<br><span class="accent">ТВОИ ЗВЁЗДЫ.</span></h1>
+  <p>Новый RP-сервер в GTA 5. Живи второй жизнью: работа, бизнес, семья, преступный мир — всё решаешь ты.</p>
+  <a href="#howto" class="btn-main">НАЧАТЬ ИГРАТЬ</a>
+  <div class="stats">
+    <div><b id="online-count">187</b><span>игроков онлайн</span></div>
+    <div><b>24/7</b><span>сервер работает</span></div>
+    <div><b>5 ГБ</b><span>свободно</span></div>
+  </div>
+</section>
+
+<section id="servers">
+  <h2>Наши серверы</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>STARS RP — Основной</h3>
+      <p class="status online">● ONLINE</p>
+      <p>Онлайн: 187 / 250 · Основной сервер проекта</p>
+      <button onclick="copyAddress('cfx.re/join/ваш_адрес')">Подключиться</button>
+    </div>
+    <div class="card">
+      <h3>STARS RP — Хардкор</h3>
+      <p class="status online">● ONLINE</p>
+      <p>Онлайн: 64 / 150 · Усложнённая экономика, строгое наказание за NonRP</p>
+      <button onclick="copyAddress('cfx.re/join/ваш_адрес')">Подключиться</button>
+    </div>
+    <div class="card">
+      <h3>STARS RP — Тест</h3>
+      <p class="status offline">● ОФФЛАЙН</p>
+      <p>Онлайн: 0 / 100 · Тестовый сервер для разработчиков</p>
+      <button onclick="copyAddress('cfx.re/join/ваш_адрес')">Подключиться</button>
+    </div>
+  </div>
+</section>
+
+<section id="rules">
+  <h2>Краткие правила</h2>
+  <ul class="rules">
+    <li>Регистрируясь на сервере, вы соглашаетесь с правилами проекта.</li>
+    <li>Запрещены читы, макросы и багоюз — пермабан без права апелляции.</li>
+    <li>DM / RDM / VDM — убийство без RP-причины запрещено.</li>
+    <li>После смерти действует NLR: персонаж не помнит обстоятельства гибели.</li>
+    <li>Респавн в больнице — штраф 10% наличных на лечение.</li>
+    <li>Продажа игровых ценностей за реальные деньги — пермабан.</li>
+  </ul>
+  <p class="note">Полный свод правил — в Discord-канале #правила и в лаунчере Stars RP.</p>
+</section>
+
+<section id="howto">
+  <h2>Как начать играть</h2>
+  <ol>
+    <li>Купи и установи лицензионную GTA V (Steam, Epic Games, Rockstar Launcher).</li>
+    <li>Скачай клиент FiveM с официального сайта fivem.net.</li>
+    <li>Запусти FiveM и войди в аккаунт Rockstar.</li>
+    <li>Нажми F8 в игре и введи: <code>connect cfx.re/join/ваш_адрес</code></li>
+    <li>Или скачай наш лаунчер Stars RP — он сам подключит тебя к серверу.</li>
+  </ol>
+</section>
+
+<footer>
+  <p>Stars RP — неофициальный RP-проект. FiveM и Grand Theft Auto V — собственность Rockstar Games и Cfx.re.</p>
+  <p>© 2026 Stars RP. Все права защищены.</p>
+</footer>
+
+<script>
+function copyAddress(addr){
+  navigator.clipboard.writeText("connect " + addr);
+  alert("Команда подключения скопирована! Вставь её в консоль FiveM (F8)");
+}
+</script>
+
+</body>
+</html>
